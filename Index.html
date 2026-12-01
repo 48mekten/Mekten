@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>48 МЕКТЕП – SMART SCHOOL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7fc;color:#18304d}
+header{background:#102d52;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{padding:65px 7%;background:linear-gradient(120deg,#103b70,#168bd2);color:white}
+.hero h1{font-size:36px;margin:10px 0}
+.hero p{font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#ffcc52;color:#18304d;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:12px;border:0;cursor:pointer}
+section{padding:38px 6%}
+h2{color:#123d70}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.card{background:white;padding:22px 16px;border-radius:15px;box-shadow:0 4px 16px #18304d12}
+.card h3{color:#1767a9}
+.icon{font-size:32px}
+.news{background:#e6f2ff;padding:20px;border-radius:12px;margin:12px 0}
+footer{background:#102d52;color:white;text-align:center;padding:28px}
+input{padding:13px;width:100%;border:1px solid #ccd8e5;border-radius:9px;margin:8px 0}
+#answer{background:#e9f5ff;padding:15px;border-radius:10px;margin-top:12px;line-height:1.5}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🏫 48 МЕКТЕП | SMART SCHOOL</div>
+<nav>
+<a href="#home">Басты бет</a>
+<a href="#about">Мектеп</a>
+<a href="#sections">Бөлімдер</a>
+<a href="#news">Жаңалықтар</a>
+<a href="#ai">ЖИ көмекші</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<p>БОЛАШАҚҚА БАҒДАР – БІЛІММЕН!</p>
+<h1>48 МЕКТЕП – SMART SCHOOL</h1>
+<p>Жасанды интеллектпен дамыған заманауи ақылды мектеп.</p>
+<a href="#about" class="btn">Мектеппен танысу →</a>
+</div>
+
+<section id="about">
+<h2>🏫 Мектеп туралы</h2>
+<div class="card">
+<h3>Қош келдіңіздер!</h3>
+<p>48 мектептің ресми ақпараттық сайтына қош келдіңіздер! Біздің мақсатымыз – сапалы білім, саналы тәрбие және цифрлық технологияларды дамыту.</p>
+<p><b>Бағытымыз:</b> Білім • Инновация • Жасанды интеллект • Болашақ</p>
+</div>
+</section>
+
+<section id="sections">
+<h2>📚 Мектеп бөлімдері</h2>
+<div class="grid">
+<div class="card"><div class="icon">👩‍🏫</div><h3>Мұғалімдер</h3><p>Педагогтер туралы ақпарат</p></div>
+<div class="card"><div class="icon">🎓</div><h3>Оқушылар</h3><p>Оқушылар жетістіктері</p></div>
+<div class="card"><div class="icon">📰</div><h3>Жаңалықтар</h3><p>Мектеп жаңалықтары</p></div>
+<div class="card"><div class="icon">🤖</div><h3>Жасанды интеллект</h3><p>Ақылды технологиялар</p></div>
+<div class="card"><div class="icon">📖</div><h3>Кітапхана</h3><p>Оқу ресурстары</p></div>
+<div class="card"><div class="icon">🏆</div><h3>Жетістіктер</h3><p>Байқаулар мен марапаттар</p></div>
+</div>
+</section>
+
+<section id="news">
+<h2>📰 Мектеп жаңалықтары</h2>
+<div class="news"><b>📢 Мектеп жаңалықтары</b><p>Бұл бөлімге мектептің соңғы жаңалықтары жарияланады.</p></div>
+<div class="news"><b>🏆 Оқушылар жетістігі</b><p>Оқушылардың жетістіктері мен марапаттары.</p></div>
+<div class="news"><b>💡 Цифрлық білім</b><p>Жаңа технологиялар мен жасанды интеллект.</p></div>
+</section>
+
+<section id="ai">
+<h2>🤖 SMART AI – ЖИ көмекшісі</h2>
+<div class="card">
+<p>Сәлем! Мен 48 мектептің виртуалды көмекшісімін. Сұрағыңызды жазыңыз.</p>
+<input id="question" placeholder="Мысалы: Мектеп туралы айтып бер">
+<button class="btn" onclick="askAI()">Сұрақ қою</button>
+<div id="answer">Жауап осы жерде көрсетіледі.</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>📞 Байланыс</h2>
+<div class="card">
+<p><b>Мектеп:</b> №48 мектеп</p>
+<p><b>Сайт:</b> 48 МЕКТЕП – SMART SCHOOL</p>
+<p>Мектептің нақты мекенжайы мен байланыс нөмірі кейін енгізіледі.</p>
+</div>
+</section>
+
+<footer>
+<h3>🏫 48 МЕКТЕП – SMART SCHOOL</h3>
+<p>Білім • Инновация • Болашақ</p>
+<p>© 2026 Барлық құқықтар қорғалған</p>
+</footer>
+
+<script>
+function askAI(){
+let q=document.getElementById("question").value.toLowerCase();
+let a="Сұрағыңызға рақмет! Қосымша ақпаратты мектеп әкімшілігінен нақтылауға болады.";
+if(q.includes("мектеп")) a="48 МЕКТЕП – SMART SCHOOL сайтына қош келдіңіз! Біздің мақсатымыз – сапалы білім мен заманауи технологияларды дамыту.";
+else if(q.includes("мұғалім")) a="Мұғалімдер туралы ақпарат мектептің педагогтер бөлімінде орналастырылады.";
+else if(q.includes("оқушы")) a="Оқушылар бөлімінде білім алушылардың жетістіктері жарияланады.";
+else if(q.includes("жаңалық")) a="Мектеп жаңалықтары арнайы жаңалықтар бөлімінде жарияланады.";
+else if(q.includes("кітап")) a="Кітапхана бөлімінде оқу материалдары орналастырылады.";
+else if(q.includes("жасанды интеллект")||q.includes("жи")) a="Жасанды интеллект – білім беруді жаңа деңгейге көтеретін заманауи технология.";
+document.getElementById("answer").innerText=a;
+}
+</script>
+</body>
+</html>
